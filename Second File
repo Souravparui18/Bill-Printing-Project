@@ -1,0 +1,43 @@
+public class oopsPackets {
+   public static class Item {
+       String name;
+       double price;
+       int quantity;
+
+       public Item(String name, double price, int quantity) {
+           this.name = name;
+           this.price = price;
+           this.quantity = quantity;
+       }
+
+       public double getTotal() {
+           return price * quantity;
+       }
+
+   }
+   public static class Order {
+      Item item1;
+      Item item2;
+      Item item3;
+
+      public void setItems(Item i1, Item i2, Item i3) {
+          item1 = i1;
+          item2 = i2;
+          item3 = i3;
+      }
+      public double totalAmount() {
+          return item1.getTotal() + item2.getTotal() + item3.getTotal();
+      }
+
+      public void printBill() {
+          System.out.println(item1.name + " x " + item1.quantity + " = " + item1.getTotal());
+          System.out.println(item2.name + " x " + item2.quantity + " = " + item2.getTotal());
+          System.out.println(item3.name + " x " + item3.quantity + " = " + item3.getTotal());
+          System.out.println("-------------------");
+          System.out.println("TotalAmount " + totalAmount());
+      }
+
+
+   }
+
+}
