@@ -1,0 +1,12 @@
+ public class oops {
+     public static void main(String[] args) {
+         oopsPackets.Item i1 = new oopsPackets.Item("book", 40, 3);
+         oopsPackets.Item i2 = new oopsPackets.Item("pen", 10, 1);
+         oopsPackets.Item i3 = new oopsPackets.Item("eraser", 5, 1);
+         oopsPackets.Order order = new oopsPackets.Order();
+         order.setItems(i1,i2,i3);
+         order.printBill();
+
+     }
+
+ }
